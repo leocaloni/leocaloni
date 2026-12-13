@@ -52,7 +52,7 @@ I'm a Computer Science student at **Instituto Mauá de Tecnologia** (graduating 
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=leocaloni&hide_title=true&show_icons=true&hide=issues&theme=github_dark&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leocaloni&layout=compact&langs_count=4&hide=jupyter%20notebook,dart,html,cmake,scss,less&theme=github_dark&hide_border=true" alt="Top languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leocaloni&layout=compact&langs_count=4&hide=jupyter%20notebook,dart,html,cmake,scss,css,less&theme=github_dark&hide_border=true" alt="Top languages"/>
 </div>
 
 ---
